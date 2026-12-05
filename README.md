@@ -2,7 +2,7 @@
 
 A dark theme for [Omarchy](https://omarchy.org) inspired by the look of *Ghost in the Shell* (1995): a teal night city, cyberbrain green, and a violet second color. The name comes from *Kōkaku* (攻殻), "shell".
 
-![Kokaku desktop with the Night patrol background](preview.png)
+![Kokaku on a real Omarchy desktop: Neovim, btop and lazygit over the Night patrol background](preview.png)
 
 ## Install
 
@@ -40,7 +40,7 @@ The theme applies right away as **Kokaku**.
 | ![Dive: underwater light rays and bubbles](previews/3-kokaku-inmersion.jpg) | ![Rain: rain on glass with neon bokeh](previews/4-kokaku-lluvia.jpg) |
 | **Dive** (浮上) | **Rain** (雨) |
 
-The images in `screenshots/` are rendered with `omarchy agent look theme`, one per background.
+`preview.png` is a capture of a real Omarchy session. The images in `screenshots/` are rendered with `omarchy agent look theme`, one per background.
 
 ## Credits and license
 
