@@ -1,0 +1,39 @@
+# Kokaku: an Omarchy theme inspired by the look of Ghost in the Shell (1995).
+# Teal night city, cyberbrain green and a violet second color.
+mode = "dark"
+
+accent = "#3fe0c0"
+selection = "#1b3a3a"
+muted = "#2e5250"
+
+hyprland_active_border = "rgba(3fe0c0ee) rgba(b794f6ee) 45deg"
+hyprland_inactive_border = "rgba(2e525099)"
+
+splash_accent = "#3fe0c0"
+splash_foreground = "#cfe5de"
+
+background = "#0b1416"
+dark_background = "#081012"
+darker_background = "#050b0c"
+lighter_background = "#122226"
+
+foreground = "#b9d4cc"
+dark_foreground = "#5f817b"
+light_foreground = "#cfe5de"
+bright_foreground = "#e4f4ee"
+
+red = "#e0566b"
+yellow = "#d9b96a"
+orange = "#e8875a"
+green = "#6fd68f"
+cyan = "#3fc9c0"
+blue = "#5a9fd6"
+magenta = "#b794f6"
+brown = "#6b4a3a"
+
+bright_red = "#ff7088"
+bright_yellow = "#f2d28a"
+bright_green = "#8ff7ad"
+bright_cyan = "#7ff3e6"
+bright_blue = "#86c2f2"
+bright_magenta = "#d2bcff"
